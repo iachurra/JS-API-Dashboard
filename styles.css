@@ -1,0 +1,156 @@
+ * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  padding: 2rem;
+}
+
+.main-title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  justify-items: stretch;
+  align-items: start;
+}
+
+.grid-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 100%; /* let the grid define the column width */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+}
+
+.grid-item h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.grid-item button {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.grid-item button:hover {
+  background-color: #0056b3;
+}
+
+.output {
+  margin-top: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-top: 0.5rem;
+}
+
+#currency-api{
+  /* keep the same visual style but don't force a specific width so it matches other grid items */
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: white;
+  margin: 0; /* grid spacing handles layout */
+}
+
+
+#currency-api h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+            
+
+#currency-api input{
+  display: block;
+  margin: 0.5rem auto;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+
+#currency-api button {
+  display: block;
+  width: 50%;
+  margin: 1rem auto;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+#currency-output{
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#movies-api input {
+  padding: 8px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+#movies-api button{
+  padding: 8px 12px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#movies-output {
+  margin-top: 15px
+}
+
+.api-input {
+  display: block;
+  margin: 0.5rem auto;
+  padding: 0.4rem;
+  width: 80%;
+  max-width: 250px;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#api-search {
+  width: 70%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+#public-api button {
+  margin-top: 0.5rem;
+}
